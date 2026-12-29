@@ -1,5 +1,5 @@
 {
-  "_comment": "מקור האמת היחיד לתיק העבודות. עורכים כאן, ואז: python3 tools/portfolio.py build",
+  "_comment": "Single source of truth for the portfolio page. Edit here, then run: python3 tools/portfolio.py build",
   "name": "גילן הרמן",
   "name_latin": "Gilan Herman",
   "role": "תסריטאי",
